@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>【morich】候補者様向け特別ページ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Noto Sans JP', sans-serif; }
+        .morich-red { color: #E60012; }
+        .bg-morich-red { background-color: #E60012; }
+        .border-morich-red { border-color: #E60012; }
+        .corporate-table th { background-color: #f3f4f6; width: 30%; }
+        .corporate-table td { background-color: #ffffff; }
+        .morich-highlight { border: 2px solid #E60012; background-color: #fffafa; border-radius: 8px; }
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 leading-relaxed">
+
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <img src="morich_logo.jpg" alt="morich logo" class="h-10">
+            <span class="text-sm font-bold text-gray-500">Candidate Personalized Page</span>
+        </div>
+    </header>
+
+    <nav class="bg-gray-100 border-b border-gray-200">
+        <div class="container mx-auto px-4 py-6">
+            <h2 class="text-lg font-bold mb-4 border-l-4 border-morich-red pl-2">ご紹介企業一覧</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                <a href="#company1" class="bg-white p-3 rounded shadow-sm hover:shadow-md transition-shadow flex items-center space-x-2 border border-gray-200">
+                    <span class="bg-morich-red text-white text-xs font-bold px-2 py-1 rounded">1</span>
+                    <span class="font-bold text-sm">株式会社SHIFT AI</span>
+                </a>
+                <a href="#company2" class="bg-white p-3 rounded shadow-sm hover:shadow-md transition-shadow flex items-center space-x-2 border border-gray-200">
+                    <span class="bg-morich-red text-white text-xs font-bold px-2 py-1 rounded">2</span>
+                    <span class="font-bold text-sm">株式会社カウシェ</span>
+                </a>
+                <a href="#company3" class="bg-white p-3 rounded shadow-sm hover:shadow-md transition-shadow flex items-center space-x-2 border border-gray-200">
+                    <span class="bg-morich-red text-white text-xs font-bold px-2 py-1 rounded">3</span>
+                    <span class="font-bold text-sm">リビン・テクノロジーズ株式会社</span>
+                </a>
+                <a href="#company4" class="bg-white p-3 rounded shadow-sm hover:shadow-md transition-shadow flex items-center space-x-2 border border-gray-200">
+                    <span class="bg-morich-red text-white text-xs font-bold px-2 py-1 rounded">4</span>
+                    <span class="font-bold text-sm">株式会社エムニ</span>
+                </a>
+                <a href="#company5" class="bg-white p-3 rounded shadow-sm hover:shadow-md transition-shadow flex items-center space-x-2 border border-gray-200">
+                    <span class="bg-morich-red text-white text-xs font-bold px-2 py-1 rounded">5</span>
+                    <span class="font-bold text-sm">モノグサ株式会社</span>
+                </a>
+                <a href="#company6" class="bg-white p-3 rounded shadow-sm hover:shadow-md transition-shadow flex items-center space-x-2 border border-gray-200">
+                    <span class="bg-morich-red text-white text-xs font-bold px-2 py-1 rounded">6</span>
+                    <span class="font-bold text-sm">株式会社トーガシ</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container mx-auto px-4 py-10 space-y-24">
+
+        <section id="company1" class="scroll-mt-24">
+            <div class="mb-4 flex flex-wrap gap-2">
+                <span class="bg-gray-800 text-white text-xs font-bold px-3 py-1 rounded-full">人事部長（Head of HR）</span>
+                <span class="bg-gray-800 text-white text-xs font-bold px-3 py-1 rounded-full">正社員</span>
+            </div>
+            <h1 class="text-3xl md:text-4xl font-black mb-6 tracking-tighter">株式会社SHIFT AI</h1>
+            
+            <div class="bg-blue-50 p-6 rounded-lg mb-8 border border-blue-100">
+                <h3 class="text-sm font-bold text-blue-800 mb-3 uppercase tracking-widest">Corporate Overview</h3>
+                <table class="w-full text-sm border-collapse corporate-table">
+                    <tr><th class="border p-3 text-left">本社住所</th><td class="border p-3">〒150-0002 東京都渋谷区渋谷2丁目24-12 渋谷スクランブルスクエア</td></tr>
+                    <tr><th class="border p-3 text-left">設立</th><td class="border p-3">2022年3月</td></tr>
+                    <tr><th class="border p-3 text-left">上場区分</th><td class="border p-3">未上場（N-2）</td></tr>
+                </table>
+            </div>
+
+            <div class="space-y-6 text-gray-700">
+                <p class="whitespace-pre-wrap">株式会社SHIFT AIは、2022年3月に設立された企業で、「日本をAI先進国に」というビジョンのもと、AI関連のメディア事業・コミュニティ事業・法人事業の三本柱で事業を展開しています。<br>生成AIをはじめとするAI技術のビジネス活用を学べる国内最大級のコミュニティ「SHIFT AI」を運営しており、会員数はすでに2万人を超えています。個人向けだけでなく、法人向けのリスキリング支援サービス「SHIFT AI for Biz」や、教育機関向けの「SHIFT AI for School」なども展開し、幅広い分野でAI人材の育成を推進しています。<br>また、最新のAIトレンドやツール情報を発信するメディア「SHIFT AI TIMES」を運営し、X（旧Twitter）では約10万人のフォロワーを有するほか、TikTokやYouTube、Instagramなど複数のSNSでも情報発信を行っています。<br>法人事業では、企業向けに生成AI活用の研修から導入推進までを包括的に支援しており、これまでに2,500社以上の企業をサポート。法人向け研修事業は月次300％成長を継続するなど、急拡大フェーズにあります。</p>
+                
+                <div class="morich-highlight p-6">
+                    <h4 class="morich-red font-black text-lg mb-2">morichオススメPoint</h4>
+                    <p class="text-sm font-bold leading-relaxed">★役員リレーション<br>AIの活用率は中国56.3%・米国46.3%に対し、日本は9%と大幅に遅れをとっている現状がありSHIFTAIのサービス拡大を通じて、年間100万人のAI人材を生み出す日本トップのAI人材育成企業を目指しています。<br>大手エンタープライズ企業から、従業員30名くらいの地方企業まで、延べ2500社ほどの生成AI支援の実績がありマーケティングに力を入れていることもあり、引き合いは多く、今後も右肩上がりに増える見込みです。<br>フルリモート・フルフレックス体制で、時間や場所に縛られない働き方ができ、平均年齢も36歳と子育て世代も多いカルチャーです。</p>
+                </div>
+
+                <div class="bg-gray-100 p-6 rounded-lg">
+                    <h4 class="font-bold mb-2">代表プロフィール：木内 翔大氏</h4>
+                    <p class="text-sm">1990年東京都生まれ。大学時代からフリーランスエンジニアとして活動し、2013年には日本初のマンツーマン専門プログラミングスクール「SAMURAI ENGINEER」を創業。累計4万人以上を指導した後、2022年に株式会社SHIFT AIを立ち上げ、「日本をAI先進国に」という理念のもと、AIのビジネス活用を広げる取り組みをリードされています。</p>
+                </div>
+
+                <div class="border-t pt-6">
+                    <h4 class="font-bold mb-4">JOB情報：人事部長（Head of HR）</h4>
+                    <div class="text-sm space-y-4">
+                        <p class="font-bold underline text-morich-red">業務内容</p>
+                        <p class="whitespace-pre-wrap">事業成長および上場準備を見据え、採用・労務・制度・組織開発を横断し、経営戦略と一体となった人事の意思決定・実行をリードしていただきます。単なる人事施策の推進ではなく、「どのような組織・人材構成で事業を伸ばすか」を経営陣と共に決定する役割を期待しています。</p>
+                        <p class="font-bold underline text-morich-red">応募資格</p>
+                        <p class="whitespace-pre-wrap text-xs text-gray-600">・事業会社において、人事責任者またはそれに準ずる立場で人事領域を統括した経験（5年以上）<br>・メンバーマネジメント経験（5名以上）<br>・採用・労務・制度設計・組織開発のいずれか一部ではなく、複数領域を横断して全体設計・意思決定を行った経験</p>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap gap-4 mt-6">
+                    <a href="https://shift-ai.co.jp/" target="_blank" class="text-blue-600 font-bold hover:underline">企業公式サイト</a>
+                    <a href="https://speakerdeck.com/shiftai/shift-ai-hui-she-shao-jie-zi-liao" target="_blank" class="text-blue-600 font-bold hover:underline">会社紹介資料</a>
+                    <a href="https://www.wantedly.com/companies/company_4213926/stories" target="_blank" class="text-blue-600 font-bold hover:underline">公式Wantedly</a>
+                </div>
+            </div>
+        </section>
+
+        <hr class="border-gray-200">
+
+        <section id="company2" class="scroll-mt-24">
+            <div class="mb-4 flex flex-wrap gap-2">
+                <span class="bg-gray-800 text-white text-xs font-bold px-3 py-1 rounded-full">コーポレート部長</span>
+                <span class="bg-gray-800 text-white text-xs font-bold px-3 py-1 rounded-full">IPO準備</span>
+            </div>
+            <h1 class="text-3xl md:text-4xl font-black mb-6 tracking-tighter">株式会社カウシェ</h1>
+            
+            <div class="bg-gray-100 p-6 rounded-lg mb-8">
+                <h3 class="text-sm font-bold text-gray-500 mb-3 uppercase tracking-widest">Corporate Overview</h3>
+                <table class="w-full text-sm border-collapse corporate-table">
+                    <tr><th class="border p-3 text-left">本社住所</th><td class="border p-3">〒150-0002 東京都渋谷区道玄坂1丁目10-8 渋谷道玄坂東急ビル 2F</td></tr>
+                    <tr><th class="border p-3 text-left">設立</th><td class="border p-3">2020年4月</td></tr>
+                    <tr><th class="border p-3 text-left">累計調達額</th><td class="border p-3">約46億円</td></tr>
+                    <tr><th class="border p-3 text-left">上場区分</th><td class="border p-3">未上場（IPO準備中）</td></tr>
+                </table>
+            </div>
+
+            <div class="space-y-6 text-gray-700">
+                <p class="whitespace-pre-wrap">2020年4月創業。「世界一楽しいショッピング体験をつくる」をビジョンに、「誰かと一緒に」を楽しむシェア買いアプリ「カウシェ」を運営しています。2023年9月には「カウシェファーム」という農園ゲームをアプリ内にリリース。農園ゲーム内で育てたデジタルの作物が、収穫後に実際の商品となって自宅に届くというといった、ソーシャル性・エンタメ性を持たせたことによりユーザー数が激増（デイリーアクセス30万人）、売上も平均MoM35％で急成長しています。</p>
+                
+                <div class="morich-highlight p-6">
+                    <h4 class="morich-red font-black text-lg mb-2">morichオススメPoint</h4>
+                    <p class="text-sm font-bold leading-relaxed">★IPO準備中 ★社長リレーション<br>事業ピポット後わずか1年で粗利16倍／GMV9倍／累計300万DL を達成しV字回復されています。門奈社長は気さくで明るく、周囲から愛されるような印象の方です。ぜひ一度お話を聞いてみてはいかがでしょうか？</p>
+                </div>
+
+                <div class="bg-gray-100 p-6 rounded-lg">
+                    <h4 class="font-bold mb-2">代表プロフィール：門奈 剣平氏</h4>
+                    <p class="text-sm">1991年生まれ。日中ハーフ。慶應義塾大学卒。Loco Partnersにて海外事業立ち上げから執行役員&中国支社長を歴任。2020年4月にカウシェを起業。強みはチームビルド、大型提携、アジア進出など。</p>
+                </div>
+
+                <div class="border-t pt-6">
+                    <h4 class="font-bold mb-4">JOB情報：コーポレート部長（法務・総務・IT・内部監査）</h4>
+                    <div class="text-sm space-y-4">
+                        <p class="font-bold underline text-morich-red">業務内容</p>
+                        <p class="whitespace-pre-wrap">法務・総務・IT・内部監査の全領域を統括しながら、IPO準備と事業成長支援を両輪で推進していただきます。特に、IPO準備に向けたコーポレートガバナンスの整備、社内規程の構築、内部統制の評価・整備などを担当します。</p>
+                        <p class="font-bold underline text-morich-red">応募資格</p>
+                        <p class="whitespace-pre-wrap text-xs">・法務実務の経験5年以上<br>・プラットフォーム事業（ECなど）での法務経験<br>・スタートアップでのコーポレート業務・マネジメント経験</p>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap gap-4 mt-6">
+                    <a href="https://about.kauche.com/" target="_blank" class="text-blue-600 font-bold hover:underline">企業公式サイト</a>
+                    <a href="https://speakerdeck.com/kauche/about-kauche" target="_blank" class="text-blue-600 font-bold hover:underline">会社説明資料（事業・組織）</a>
+                    <a href="https://enjoy-working.kauche.com/" target="_blank" class="text-blue-600 font-bold hover:underline">採用ページ</a>
+                    <a href="https://note.com/kauche" target="_blank" class="text-blue-600 font-bold hover:underline">社員インタビュー（note）</a>
+                </div>
+            </div>
+        </section>
+
+        <hr class="border-gray-200">
+
+        <section id="company3" class="scroll-mt-24">
+            <div class="mb-4 flex flex-wrap gap-2">
+                <span class="bg-gray-800 text-white text-xs font-bold px-3 py-1 rounded-full">人事責任者</span>
+                <span class="bg-gray-800 text-white text-xs font-bold px-3 py-1 rounded-full">CHRO候補</span>
+            </div>
+            <h1 class="text-3xl md:text-4xl font-black mb-6 tracking-tighter">リビン・テクノロジーズ株式会社</h1>
+            
+            <div class="bg-blue-50 p-6 rounded-lg mb-8">
+                <h3 class="text-sm font-bold text-blue-800 mb-3 uppercase tracking-widest">Corporate Overview</h3>
+                <table class="w-full text-sm border-collapse corporate-table">
+                    <tr><th class="border p-3 text-left">本社住所</th><td class="border p-3">〒103-0012 東京都中央区日本橋堀留町1-8-12 ホウライ堀留ビル8階</td></tr>
+                    <tr><th class="border p-3 text-left">設立</th><td class="border p-3">2004年1月</td></tr>
+                    <tr><th class="border p-3 text-left">上場区分</th><td class="border p-3">東証グロース / 名証メイン</td></tr>
+                </table>
+            </div>
+
+            <div class="space-y-6 text-gray-700">
+                <p class="whitespace-pre-wrap">2004年1月に設立。現在は主に「不動産 × Webテクノロジー」に特化したビジネスを展開している、東証グロース上場企業です。主力サービスである不動産売却マッチングプラットフォーム「リビンマッチ」は、年間24万件以上の査定依頼を受け付けており、国内最大級の規模を誇ります。業界のDXインフラとしての地位確立を目指しています。</p>
+                
+                <div class="morich-highlight p-6">
+                    <h4 class="morich-red font-black text-lg mb-2">morichオススメPoint</h4>
+                    <p class="text-sm font-bold leading-relaxed">★社長リレーション<br>2004年の設立以来、不動産テックの先駆者として「住生活の困ったをゼロにする」を掲げる成長企業です。上場企業の「第二創業期」として、M&Aの推進や新規事業（リアル仲介）の立ち上げなど、ダイナミックな成長フェーズに携われます。将来のCOO候補や事業責任者として、経営視座を持って働ける環境です。</p>
+                </div>
+
+                <div class="bg-gray-100 p-6 rounded-lg">
+                    <h4 class="font-bold mb-2">代表プロフィール：川合 大無氏</h4>
+                    <p class="text-sm">1975年生まれ。サイバーエージェントを経て、2004年に株式会社シースタイル（現：リビン・テクノロジーズ株式会社）を設立。森本がMCを務める「morichの部屋」にもご出演いただいています。</p>
+                </div>
+
+                <div class="border-t pt-6">
+                    <h4 class="font-bold mb-4">JOB情報：人事責任者（CHRO候補）</h4>
+                    <p class="text-sm whitespace-pre-wrap">人事の責任者として、採用戦略の立案・実行、社員の育成、評価制度や人事制度の設計・アップデート、そして組織開発までを一貫して主導します。特にM&Aを支えるための組織と文化の融合（PMI）を推進し、全社的な人材マネジメントを通じて、次世代の経営を担う人材が育つ組織基盤を構築します。</p>
+                </div>
+
+                <div class="flex flex-wrap gap-4 mt-6">
+                    <a href="https://www.lvn.co.jp/" target="_blank" class="text-blue-600 font-bold hover:underline">企業公式サイト</a>
+                    <a href="https://morich-to.com/post-7888/" target="_blank" class="text-blue-600 font-bold hover:underline">morichの部屋（YouTube出演回）</a>
+                </div>
+            </div>
+        </section>
+
+        <hr class="border-gray-200">
+
+        <section id="company4" class="scroll-mt-24">
+            <div class="mb-4 flex flex-wrap gap-2">
+                <span class="bg-gray-800 text-white text-xs font-bold px-3 py-1 rounded-full">コーポレート統括</span>
+                <span class="bg-gray-800 text-white text-xs font-bold px-3 py-1 rounded-full">執行役員候補</span>
+            </div>
+            <h1 class="text-3xl md:text-4xl font-black mb-6 tracking-tighter">株式会社エムニ</h1>
+            
+            <div class="bg-blue-50 p-6 rounded-lg mb-8">
+                <h3 class="text-sm font-bold text-blue-800 mb-3 uppercase tracking-widest">Corporate Overview</h3>
+                <table class="w-full text-sm border-collapse corporate-table">
+                    <tr><th class="border p-3 text-left">本社住所</th><td class="border p-3">〒101-0031 東京都千代田区東神田1丁目11-5 石田ビル東神田3F</td></tr>
+                    <tr><th class="border p-3 text-left">拠点</th><td class="border p-3">松尾研発・京都大学発スタートアップ</td></tr>
+                    <tr><th class="border p-3 text-left">上場区分</th><td class="border p-3">未上場（N-3）</td></tr>
+                </table>
+            </div>
+
+            <div class="space-y-6 text-gray-700">
+                <p class="whitespace-pre-wrap">製造業に特化した生成AI活用スタートアップ。松尾研発かつ京都大学発の学術基盤と技術力を背景に、オーダーメイドAIの企画から導入・運用まで一気通貫で支援。熟練工の暗黙知をAIで抽出・言語化する『AIインタビュアー』や、生成AIを組み込んだ業務支援システムを提供。現在、外部調達に頼らず自社収益で黒字経営を続けており、2029年の上場を見据えています。</p>
+                
+                <div class="morich-highlight p-6">
+                    <h4 class="morich-red font-black text-lg mb-2">morichオススメPoint</h4>
+                    <p class="text-sm font-bold leading-relaxed">★IPO準備フェーズ：N-3期 ★社長リレーション<br>エムニ社の最大の強みは、松尾研究所を基点とする強力なアカデミアとのネットワークと、最高峰のAI技術力にあります。代表の下野様は「Forbes JAPAN 30 UNDER 30 2025」に選出されるなど、今最も注目される若手起業家の一人です。自社収益での黒字経営という堅実さも大きな魅力です。</p>
+                </div>
+
+                <div class="bg-gray-100 p-6 rounded-lg">
+                    <h4 class="font-bold mb-2">代表プロフィール：下野 祐太氏</h4>
+                    <p class="text-sm">京都大学大学院卒。松尾研究所にて製造業向けのAI社会実装に従事。Forbes JAPAN 30 UNDER 30 2025選出。技術とビジネスの両輪を自ら回す次世代リーダーです。</p>
+                </div>
+
+                <div class="border-t pt-6">
+                    <h4 class="font-bold mb-4">JOB情報：コーポレート部門統括責任者候補</h4>
+                    <p class="text-sm whitespace-pre-wrap">経理・法務・労務・情シス・人事オペレーションを横断で統括し、上場に耐える管理基盤を作り切る役割を担っていただきます。単なる管理機能の整備に留まらず、現場で実際に機能する仕組みの設計と、事業スピードを落とさないガバナンス体制の構築を期待しています。</p>
+                </div>
+
+                <div class="flex flex-wrap gap-4 mt-6">
+                    <a href="https://www.emuniinc.jp/" target="_blank" class="text-blue-600 font-bold hover:underline">企業公式サイト</a>
+                </div>
+            </div>
+        </section>
+
+        <hr class="border-gray-200">
+
+        <section id="company5" class="scroll-mt-24">
+            <div class="mb-4 flex flex-wrap gap-2">
+                <span class="bg-gray-800 text-white text-xs font-bold px-3 py-1 rounded-full">HR責任者(候補)</span>
+                <span class="bg-gray-800 text-white text-xs font-bold px-3 py-1 rounded-full">N-1期</span>
+            </div>
+            <h1 class="text-3xl md:text-4xl font-black mb-6 tracking-tighter">モノグサ株式会社</h1>
+            
+            <div class="bg-blue-50 p-6 rounded-lg mb-8">
+                <h3 class="text-sm font-bold text-blue-800 mb-3 uppercase tracking-widest">Corporate Overview</h3>
+                <table class="w-full text-sm border-collapse corporate-table">
+                    <tr><th class="border p-3 text-left">本社住所</th><td class="border p-3">〒102-0072 東京都千代田区飯田橋3-8-5 住友不動産飯田橋駅前ビル 7階</td></tr>
+                    <tr><th class="border p-3 text-left">設立</th><td class="border p-3">2016年8月</td></tr>
+                    <tr><th class="border p-3 text-left">上場区分</th><td class="border p-3">未上場（N-1）</td></tr>
+                </table>
+            </div>
+
+            <div class="space-y-6 text-gray-700">
+                <p class="whitespace-pre-wrap">2016年8月設立。AIを活用した記憶のプラットフォーム『Monoxer（モノグサ）』を開発・運営しています。個人塾から大手塾、学校、法人教育まで幅広く導入されており、2022年4月には導入教室数が4000を突破。記憶を定量的に計測・可視化させる独自技術を武器に、グローバル展開やマーケティング領域への進出も見据えた急成長スタートアップです。</p>
+                
+                <div class="morich-highlight p-6">
+                    <h4 class="morich-red font-black text-lg mb-2">morichオススメPoint</h4>
+                    <p class="text-sm font-bold leading-relaxed">★IPO準備フェーズ：N-1期 ★過去入社実績アリ<br>Google、リクルート、メルカリなどトップ企業出身者が集うプロフェッショナル集団です。非常に目的合理的でシンプルな文化ながら、穏やかで善良な雰囲気のメンバーが多いのが特徴です。組織のボトルネックを解消することが事業成長に直結する、HRとして最も面白いフェーズでの参画となります。</p>
+                </div>
+
+                <div class="bg-gray-100 p-6 rounded-lg">
+                    <h4 class="font-bold mb-2">代表プロフィール：竹内 孝太朗氏</h4>
+                    <p class="text-sm">名古屋大学卒。リクルートにて最年少全社表彰や「スタディサプリ」の立ち上げを経験。高校の同級生である畔柳氏（元Google）と共にMonoxerを創業。</p>
+                </div>
+
+                <div class="border-t pt-6">
+                    <h4 class="font-bold mb-4">JOB情報：HR責任者(候補)</h4>
+                    <p class="text-sm whitespace-pre-wrap">全社採用戦略の策定・設計、事業戦略に連動した人事企画（評価・報酬設計）、HR組織のマネジメントを担っていただきます。将来的にはCHRO候補として経営全体にコミットいただくことも期待しています。</p>
+                </div>
+
+                <div class="flex flex-wrap gap-4 mt-6">
+                    <a href="https://corp.monoxer.com/company/" target="_blank" class="text-blue-600 font-bold hover:underline">企業公式サイト</a>
+                    <a href="https://speakerdeck.com/monoxer/monoxer-inc-cai-yong-zi-liao" target="_blank" class="text-blue-600 font-bold hover:underline">採用ピッチ資料</a>
+                    <a href="https://www.fastgrow.jp/articles/monoxer-takeuchi" target="_blank" class="text-blue-600 font-bold hover:underline">代表インタビュー</a>
+                </div>
+            </div>
+        </section>
+
+        <hr class="border-gray-200">
+
+        <section id="company6" class="scroll-mt-24">
+            <div class="mb-4 flex flex-wrap gap-2">
+                <span class="bg-gray-800 text-white text-xs font-bold px-3 py-1 rounded-full">人事（課長-部長候補）</span>
+                <span class="bg-gray-800 text-white text-xs font-bold px-3 py-1 rounded-full">老舗×変革</span>
+            </div>
+            <h1 class="text-3xl md:text-4xl font-black mb-6 tracking-tighter">株式会社トーガシ</h1>
+            
+            <div class="bg-blue-50 p-6 rounded-lg mb-8">
+                <h3 class="text-sm font-bold text-blue-800 mb-3 uppercase tracking-widest">Corporate Overview</h3>
+                <table class="w-full text-sm border-collapse corporate-table">
+                    <tr><th class="border p-3 text-left">本社住所</th><td class="border p-3">〒104-0041 東京都中央区新富2-14-4 住友新富ビル 2F</td></tr>
+                    <tr><th class="border p-3 text-left">創業</th><td class="border p-3">1965年</td></tr>
+                    <tr><th class="border p-3 text-left">上場区分</th><td class="border p-3">未上場（IPO準備中 N-4以前）</td></tr>
+                </table>
+            </div>
+
+            <div class="space-y-6 text-gray-700">
+                <p class="whitespace-pre-wrap">1965年に創業。展示会やイベントの企画から設計、施工、運営までをすべて自社で手がけている「総合イベントプロデュース企業」です。年間3,000件以上のイベントを手がけ、売上高は67億円に達する堅実な成長企業です。「WebX」や「Climbers」といった大型イベントも担当し、就職イベントでは市場をほぼ独占する強みを持っています。</p>
+                
+                <div class="morich-highlight p-6">
+                    <h4 class="morich-red font-black text-lg mb-2">morichオススメPoint</h4>
+                    <p class="text-sm font-bold leading-relaxed">老舗企業ながら、代表の吉田様のもとで「戦略的プロデュース会社」へと大胆な変革を遂げています。安定した基盤を持ちつつ、上場を見据えた組織強化という非常にエキサイティングなフェーズです。特に新卒採用と育成に力を入れており、会社の未来を創る人材戦略を主導できます。</p>
+                </div>
+
+                <div class="bg-gray-100 p-6 rounded-lg">
+                    <h4 class="font-bold mb-2">代表プロフィール：吉田 守克氏</h4>
+                    <p class="text-sm">三井物産にて国内外の事業投資に従事。2006年にトーガシへ参画。イベント施工会社をプロデュース会社へ変革させ、Web3等の新技術領域にも積極的に挑戦されています。</p>
+                </div>
+
+                <div class="border-t pt-6">
+                    <h4 class="font-bold mb-4">JOB情報：人事（課長-部長候補）</h4>
+                    <p class="text-sm whitespace-pre-wrap">新卒採用の戦略設計から実行、入社後の育成・定着までを一気通貫でリードしていただきます。採用を属人化させず、再現性のある仕組みに昇華し、経営と現場を巻き込んで人材戦略を推進する役割を期待しています。</p>
+                </div>
+
+                <div class="flex flex-wrap gap-4 mt-6">
+                    <a href="https://www.tohgashi.co.jp" target="_blank" class="text-blue-600 font-bold hover:underline">企業公式サイト</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-900 text-white py-10 mt-20">
+        <div class="container mx-auto px-4 text-center">
+            <img src="morich_logo.jpg" alt="morich logo" class="h-12 mx-auto mb-6 brightness-0 invert">
+            <p class="text-gray-400 text-sm">© 2026 morich Inc. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
